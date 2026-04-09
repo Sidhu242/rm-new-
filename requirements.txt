@@ -1,9 +1,5 @@
-flask
 tensorflow-cpu
+gradio
 numpy
 pillow
-gunicorn
-
-requests
-Werkzeug
 h5py
